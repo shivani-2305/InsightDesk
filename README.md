@@ -5,7 +5,7 @@ RAG-based AI Data Assistant built with Python and Gemini API.
 Upload any document PDF and files, ask questions, and get accurate answers only from that document - no hallucination.
 
 ## Features
-- Upload PDF / Document
+- Upload PDF / Document / files
 - Ask questions from document
 - RAG-style retrieval - answers only from uploaded data
 - Secure API key handling
