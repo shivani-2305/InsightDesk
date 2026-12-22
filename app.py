@@ -3,6 +3,8 @@ import google.generativeai as genai
 import PyPDF2
 import pandas as pd
 import os
+from dotenv import load_dotenv
+load_dotenv()
 
 # Page Setup
 st.set_page_config(page_title="InsightDesk - AI Data Assistant", page_icon="📄")
@@ -12,7 +14,7 @@ st.write("Upload PDF / CSV / TXT file, ask question, get answer only from that f
 # API Key
 api_key = st.sidebar.text_input("Enter Gemini API Key", type="password")
 if not api_key:
-    api_key = os.getenv("AQ.Ab8RN6Jca5YRsaXVUPQydcA2Xpqpzq0ORe2fyR-Y5k82mktdIA")
+    api_key = os.getenv("GEMINI_API_KEY")
 
 if api_key:
     genai.configure(api_key=api_key)
@@ -78,6 +80,7 @@ if uploaded_file:
                 st.write(response.text)
 else:
     st.info("Please upload a PDF, CSV or TXT file to start.")
-
+        
+                
     
         
